@@ -29,3 +29,7 @@
 .magenta{
     background-color: magenta; 
 }
+body {
+    background-color: rgb(62, 62, 62);
+    text-align: center;
+}
